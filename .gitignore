@@ -1,0 +1,36 @@
+# Ambiente virtual
+.venv/
+venv/
+
+# Cache do Python
+__pycache__/
+*.py[cod]
+
+# Dados
+data/raw/
+data/processed/
+data/output/
+
+# Formatos de dados
+*.xlsx
+*.xls
+*.csv
+*.parquet
+
+# Variáveis de ambiente
+.env
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Editores e sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+# Backups locais e configuracoes geradas pelo painel
+app_backup_*.py
+data/config/
+
+# Logs do painel
+logs/
